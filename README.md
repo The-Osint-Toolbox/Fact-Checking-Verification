@@ -48,6 +48,7 @@
   <li><a href="https://fotoforensics.com/">FotoForensics</a>&nbsp;&nbsp;Forensics analysis tools to determine whether a picture was modified or manipulated.</li>
   <li><a href="https://blog.google/products/search/about-this-image-google-search/">Google</a>Get helpful context with about this images you find online.</li>
   <li><a href="https://huggingface.co/spaces/umm-maybe/AI-image-detector">Hugging Faces</a>&nbsp;&nbsp;This app is a proof-of-concept demonstration of using a ViT model to predict whether an artistic image was generated using AI.</li>
+  <li><a href="https://github.com/wiltodelta/raiw-source-classify">RAIW Source Classify</a>&nbsp;&nbsp;Open-source (Apache-2.0, 67 MB CPU) AI image detector and 10-provider generator classifier with 0% false positives on screenshots, diagrams, and scanned documents (<a href="https://huggingface.co/spaces/wiltodelta/ai-image-detector-leaderboard">20-detector benchmark</a>).</li>
     <li><a href="https://isthisaigenerated.app/site/ai-image-detector/">Isthisaigenerated.app</a>&nbsp;&nbsp;Warning-signal image detector for AI-generation patterns, with published limits; results are triage for a human reviewer, not proof of origin.</li>
   <li><a href="https://illuminarty.ai/en/">Illuminarty</a>&nbsp;&nbsp;Detect AI generated images, synthetic, tampered images and Deepfake.</li>
   <li><a href="https://www.invid-project.eu/">InVid</a>&nbsp;&nbsp;The InVID project develops a video verification platform to detect emerging stories and assess the reliability of video content spread via social media.</li>
