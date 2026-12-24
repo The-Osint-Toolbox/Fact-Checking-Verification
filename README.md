@@ -17,6 +17,7 @@
   <li><a href="https://pauledwardharris4th.com/ask/">Ask Seek Knowledge</a>&nbsp;&nbsp;Free AI assistant that answers with live web search and numbered sources (modes: Ask, Exact words, Trace it). Answers can be wrong; check the cited sources.</li>
   <li><a href="https://www.bbc.co.uk/news/reality_check">BBC Verify</a>&nbsp;&nbsp;The BBC's in house fact-checking team who investigate video and clips and analysing data.</li>
   <li><a href="https://www.boomlive.in/fact-check">Boomlive</a>&nbsp;&nbsp;Leading fact-checkers investigates news, public data, algorithms, social media posts, public statements of consequence.</li>
+  <li><a href="https://www.heycotton.app/for/osint-researchers">Cotton for OSINT Researchers and Fact-checkers</a>&nbsp;&nbsp;Chrome extension that keeps a copy of a page's words and shows what changed, word by word, when you return, saves a whole long page as one picture, and keeps the trail of pages that led you to a find.</li>
   <li><a href="https://www.factcheck.org/">Fact Check</a>&nbsp;&nbsp;Website that aims to reduce the level of deception and confusion in U.S. politics.</li>
   <li><a href="https://github.com/GONZOsint/factcheckexplorer">Fact Check Explorer</a>&nbsp;&nbsp;Gonzo's Python version of his fact check explorer tool.</li>
   <li><a href="https://feat.onrender.com/">FEAT</a>&nbsp;&nbsp;Gonzo's FactCheck Explore Analysis Tool.</li>
